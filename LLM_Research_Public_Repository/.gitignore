@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local datasets and large model files
+datasets/
+*.tar
+*.tar.gz
+*.jsonl
+*.jsonl.gz
+*.gguf
+
+# Local experiment outputs and temporary files
+raw_outputs/
+temp/
+*.log
+.DS_Store
+Thumbs.db

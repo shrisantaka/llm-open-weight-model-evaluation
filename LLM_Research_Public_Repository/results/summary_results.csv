@@ -1,0 +1,15 @@
+benchmark,metric,DeepSeek-R1-Distill-Qwen-7B,Qwen3-8B,Llama-3.1-8B-Instruct
+MMLU,accuracy_percent,67.37,83.16,61.05
+GSM8K,accuracy_percent,96.00,93.00,88.00
+HumanEval,pass_at_1_percent,56.71,62.80,43.29
+IFEval,strict_prompt_percent,52.13,83.55,74.49
+IFEval,strict_instruction_percent,64.03,89.09,81.53
+IFEval,loose_prompt_percent,54.53,86.14,79.11
+IFEval,loose_instruction_percent,65.59,90.77,85.01
+Efficiency,mean_response_time_seconds,11.30,4.77,7.72
+Efficiency,median_response_time_seconds,10.32,4.85,6.33
+Efficiency,mean_time_to_first_token_seconds,1.11,0.14,1.06
+Efficiency,median_time_to_first_token_seconds,0.17,0.11,0.09
+Efficiency,generation_speed_tokens_per_second,24.77,15.93,18.83
+Efficiency,peak_gpu_memory_mib,4225,4109,4123
+Efficiency,model_loading_time_seconds,53.63,51.26,47.91
